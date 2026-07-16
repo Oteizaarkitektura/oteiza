@@ -6,24 +6,24 @@
 <title>Joseba Oteiza · Dossier — Arquitecto · Urbanista · Gestión Pública</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --paper:#F4F1E8;
-    --paper-2:#ECE8DA;
-    --ink:#1B1A14;
-    --ink-soft:#3A3930;
-    --dark:#1C1B15;
+    --paper:#F2EEE8;
+    --paper-2:#E7E2D9;
+    --ink:#1D1D1B;
+    --ink-soft:#3E3B36;
+    --dark:#1D1D1B;
     --dark-2:#26251d;
-    --olive:#8C6D46;
-    --olive-bright:#B08A58;
-    --olive-deep:#6E5638;
-    --line:#C9C5B4;
-    --muted:#8f8c7e;
+    --olive:#9A8463;
+    --olive-bright:#BCA98C;
+    --olive-deep:#7E6A4E;
+    --line:#C9C2B5;
+    --muted:#7A756E;
     --muted-dark:#a6a394;
   }
   *{box-sizing:border-box;margin:0;padding:0;}
-  html,body{background:#d9d5c7;font-family:'Inter',sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;}
+  html,body{background:#d9d5c7;font-family:'Montserrat',sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;}
   body{padding:28px 12px;}
 
   .page{
@@ -33,7 +33,7 @@
   }
 
   /* ---------- shared ---------- */
-  .sect-title{font-family:'Cinzel';font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:12.5px;color:var(--ink);display:flex;align-items:center;gap:8px;}
+  .sect-title{font-family:'Montserrat';font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:12.5px;color:var(--ink);display:flex;align-items:center;gap:8px;}
   .sect-title.on-dark{color:#fff;}
   .sect-title .ic{color:var(--olive);flex:0 0 auto;}
   .rule{height:2px;background:var(--olive);width:34px;margin-top:6px;}
@@ -42,8 +42,8 @@
   /* ---------- HERO ---------- */
   .hero{position:relative;padding:34px 40px 28px 40px;display:grid;grid-template-columns:1fr auto;gap:10px;}
   .hero-grid{position:absolute;inset:0;opacity:.5;pointer-events:none;}
-  .eyebrow{font-family:'Cinzel';font-weight:600;letter-spacing:.22em;font-size:11px;color:var(--olive-deep);line-height:2.0;text-transform:uppercase;}
-  .name{font-family:'Cinzel';font-weight:700;font-size:72px;line-height:1.02;letter-spacing:.06em;color:var(--ink);margin-top:10px;}
+  .eyebrow{font-family:'Montserrat';font-weight:500;letter-spacing:.28em;font-size:10px;color:var(--muted);line-height:2.1;text-transform:uppercase;}
+  .name{font-family:'Montserrat';font-weight:600;font-size:58px;line-height:1.16;letter-spacing:.2em;color:var(--ink);margin-top:12px;text-transform:uppercase;}
   .tagline{font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-size:27px;color:var(--olive-deep);line-height:1.15;margin-top:14px;max-width:380px;}
 
   .hero-photo{position:absolute;top:12px;left:50%;transform:translateX(-40%);width:410px;height:auto;z-index:0;mix-blend-mode:multiply;pointer-events:none;}
@@ -56,7 +56,7 @@
   .cont-txt b{font-weight:600;color:var(--ink);}
 
   .quote-lead{display:flex;gap:12px;align-items:flex-start;padding:2px 40px 22px 40px;}
-  .quote-lead .qm{font-family:'Archivo';font-weight:900;font-size:52px;color:var(--olive);line-height:.6;flex:0 0 auto;}
+  .quote-lead .qm{font-family:'Montserrat';font-weight:900;font-size:52px;color:var(--olive);line-height:.6;flex:0 0 auto;}
   .quote-lead p{font-size:13.5px;line-height:1.5;color:var(--ink-soft);max-width:640px;font-style:italic;padding-top:6px;}
 
   /* ---------- BODY GRID ---------- */
@@ -71,7 +71,7 @@
   .block:last-child{margin-bottom:0;}
 
   .cifra{display:flex;align-items:baseline;gap:12px;margin-bottom:12px;}
-  .cifra .n{font-family:'Archivo';font-weight:900;font-size:40px;color:var(--olive-bright);line-height:.8;min-width:62px;}
+  .cifra .n{font-family:'Montserrat';font-weight:900;font-size:40px;color:var(--olive-bright);line-height:.8;min-width:62px;}
   .cifra .l{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#c7c5b8;line-height:1.35;font-weight:600;}
 
   .comp{display:flex;gap:10px;align-items:flex-start;margin-bottom:11px;}
@@ -98,20 +98,20 @@
   .col-mid{padding:26px 26px 26px 28px;}
   .xp-group{margin-bottom:22px;}
   .group-head{display:flex;align-items:center;gap:9px;margin-bottom:14px;}
-  .group-tag{writing-mode:initial;font-family:'Archivo';font-weight:800;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--olive);padding:5px 10px;border-radius:4px;}
+  .group-tag{writing-mode:initial;font-family:'Montserrat';font-weight:800;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--olive);padding:5px 10px;border-radius:4px;}
   .group-line{flex:1;height:1px;background:var(--line);}
 
   .tl-item{display:grid;grid-template-columns:64px 26px 44px 1fr;gap:0;padding-bottom:15px;position:relative;}
   .tl-logo{width:34px;height:34px;display:flex;align-items:center;justify-content:center;margin:0 6px 0 1px;flex:0 0 auto;}
   .tl-logo img{width:100%;height:100%;object-fit:contain;display:block;}
   .tl-item:last-child{padding-bottom:2px;}
-  .yr{font-family:'Archivo';font-weight:700;font-size:10.5px;color:var(--olive-deep);text-align:right;padding-right:12px;line-height:1.35;padding-top:1px;}
+  .yr{font-family:'Montserrat';font-weight:700;font-size:10.5px;color:var(--olive-deep);text-align:right;padding-right:12px;line-height:1.35;padding-top:1px;}
   .yr small{display:block;color:var(--muted);font-weight:600;font-size:9px;}
   .tl-mark{position:relative;display:flex;justify-content:center;}
   .tl-mark::before{content:"";position:absolute;top:4px;bottom:-15px;width:1.5px;background:var(--line);}
   .tl-item:last-child .tl-mark::before{display:none;}
   .tl-dot{width:13px;height:13px;border-radius:50%;background:var(--paper);border:2.4px solid var(--olive);z-index:1;margin-top:2px;}
-  .tl-body h4{font-family:'Archivo';font-weight:800;font-size:13px;color:var(--ink);letter-spacing:.01em;line-height:1.12;}
+  .tl-body h4{font-family:'Montserrat';font-weight:800;font-size:13px;color:var(--ink);letter-spacing:.01em;line-height:1.12;}
   .tl-body .role{font-size:10.5px;font-weight:700;color:var(--olive-deep);margin:2px 0 4px;letter-spacing:.02em;}
   .tl-body p{font-size:10.5px;line-height:1.42;color:var(--ink-soft);}
   .badge{display:inline-block;font-size:8.5px;font-weight:700;letter-spacing:.08em;color:var(--olive-deep);border:1px solid var(--olive);border-radius:3px;padding:1px 5px;margin-left:6px;vertical-align:middle;text-transform:uppercase;}
@@ -119,33 +119,34 @@
   /* right column */
   .col-right{background:var(--paper-2);padding:26px 22px 26px 22px;border-left:1px solid var(--line);}
   .edu{display:grid;grid-template-columns:46px 1fr;gap:10px;padding-bottom:15px;position:relative;}
-  .edu .ey{font-family:'Archivo';font-weight:800;font-size:12.5px;color:var(--olive);line-height:1.1;padding-top:2px;}
-  .edu h4{font-family:'Archivo';font-weight:800;font-size:11.5px;color:var(--ink);line-height:1.15;text-transform:uppercase;letter-spacing:.02em;}
+  .edu .ey{font-family:'Montserrat';font-weight:800;font-size:12.5px;color:var(--olive);line-height:1.1;padding-top:2px;}
+  .edu h4{font-family:'Montserrat';font-weight:800;font-size:11.5px;color:var(--ink);line-height:1.15;text-transform:uppercase;letter-spacing:.02em;}
   .edu p{font-size:10px;color:var(--ink-soft);line-height:1.3;margin-top:3px;}
   .edu .hon{color:var(--olive-deep);font-weight:700;}
 
   .proj{margin-bottom:14px;}
   .proj .thumb{width:100%;height:78px;background:#e4e0d0;border:1px solid var(--line);border-radius:5px;overflow:hidden;}
-  .proj h4{font-family:'Archivo';font-weight:800;font-size:11px;color:var(--ink);line-height:1.15;margin-top:7px;text-transform:uppercase;letter-spacing:.02em;}
+  .proj h4{font-family:'Montserrat';font-weight:800;font-size:11px;color:var(--ink);line-height:1.15;margin-top:7px;text-transform:uppercase;letter-spacing:.02em;}
   .proj p{font-size:9.5px;color:var(--olive-deep);font-weight:600;margin-top:2px;letter-spacing:.03em;}
 
   /* approach band */
   .approach{padding:22px 40px 24px;border-top:1px solid var(--line);position:relative;}
   .approach-head{display:flex;align-items:center;gap:10px;margin-bottom:16px;}
-  .approach-head .t{font-family:'Cinzel';font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:12.5px;}
+  .approach-head .t{font-family:'Montserrat';font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:12.5px;}
   .approach-head .s{font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-size:19px;color:var(--olive-deep);}
   .approach-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;}
   .ap{display:flex;flex-direction:column;gap:7px;}
   .ap .aic{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--olive);display:flex;align-items:center;justify-content:center;color:var(--olive-deep);}
-  .ap h5{font-family:'Archivo';font-weight:800;font-size:10.5px;text-transform:uppercase;letter-spacing:.04em;line-height:1.15;color:var(--ink);}
+  .ap h5{font-family:'Montserrat';font-weight:800;font-size:10.5px;text-transform:uppercase;letter-spacing:.04em;line-height:1.15;color:var(--ink);}
   .ap p{font-size:9.5px;line-height:1.4;color:var(--ink-soft);}
 
   /* footer */
   .closing{position:relative;background:var(--dark);color:#efeddf;padding:15px 40px 15px;overflow:hidden;}
   .closing .skyline{position:absolute;left:0;right:0;bottom:0;opacity:.22;}
-  .closing-inner{position:relative;z-index:1;display:flex;justify-content:flex-end;gap:48px;align-items:center;}
+  .closing-inner{position:relative;z-index:1;display:flex;justify-content:space-between;gap:30px;align-items:center;}
+  .foot-tag{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-size:16.5px;color:#DDD6C9;letter-spacing:.02em;padding-left:130px;}
   .foot-quote{display:flex;gap:12px;align-items:flex-start;}
-  .foot-quote .qm{font-family:'Archivo';font-weight:900;font-size:50px;color:var(--olive-bright);line-height:.6;}
+  .foot-quote .qm{font-family:'Montserrat';font-weight:900;font-size:50px;color:var(--olive-bright);line-height:.6;}
   .foot-quote p{font-size:14px;line-height:1.45;font-style:italic;max-width:520px;color:#f2f0e4;}
   .foot-meta{display:flex;flex-direction:row;gap:34px;align-items:center;}
   .meta-row{display:flex;align-items:center;gap:10px;}
@@ -258,18 +259,30 @@
 
 
   .btn-portfolio{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:18px;
-    font-family:'Cinzel';font-weight:700;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
+    font-family:'Montserrat';font-weight:700;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
     color:#fff;background:var(--olive);border:1.4px solid var(--olive);border-radius:6px;
     padding:12px 14px;text-decoration:none;transition:background .3s,color .3s,transform .3s;}
   .btn-portfolio:hover{background:transparent;color:var(--olive-deep);transform:translateY(-2px);}
+  .btn-mini-row{display:flex;gap:8px;margin-top:8px;}
+  .btn-mini{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;
+    font-family:'Montserrat';font-weight:600;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--olive-deep);background:transparent;border:1.2px solid var(--olive);border-radius:6px;
+    padding:9px 8px;text-decoration:none;transition:background .3s,color .3s,transform .3s;}
+  .btn-mini:hover{background:var(--olive);color:#fff;transform:translateY(-2px);}
 
   /* print */
   @media print{
     html,body{background:#fff;padding:0;}
-    .btn-portfolio{display:none;}
+    .btn-portfolio,.btn-mini-row{display:none;}
     .page{width:100%;box-shadow:none;margin:0;}
     @page{size:A3 portrait;margin:8mm;}
   }
+
+  /* transicion entre paginas */
+  body{opacity:0;transition:opacity .45s ease;}
+  body.pg-in{opacity:1;}
+  body.pg-out{opacity:0;transition:opacity .28s ease;}
+  @media print{ body{opacity:1 !important;transition:none !important;} }
 </style>
 </head>
 <body>
@@ -286,6 +299,13 @@
     </svg>
 
     <div class="hero-left">
+      <svg class="hero-mark" width="40" height="40" viewBox="0 0 40 40" aria-hidden="true" style="margin-bottom:12px;">
+        <g fill="none" stroke="#9A8463" stroke-width="1.2">
+          <path d="M20 14 c5 -0.6 9 3 8.6 7.4 c-0.4 4.8 -5 7.6 -9.4 7 c-4.6 -0.6 -7.6 -4 -7 -8 c0.5 -3.6 3.8 -5.8 7.8 -6.4Z"/>
+          <path d="M20 8.5 c8 -0.9 14 4.6 13.4 12 c-0.6 7.8 -7.6 12.6 -15 11.6 c-7.6 -1 -12.6 -6.6 -11.6 -13.4 c0.9 -6 6 -9.4 13.2 -10.2Z"/>
+          <path d="M20.5 3 c11 -1.2 19.4 6.6 18.4 16.8 c-0.5 5.6 -3.4 10 -7.8 12.6" opacity=".55"/>
+        </g>
+      </svg>
       <div class="eyebrow">Arquitecto · Diseño y cambios de uso<br>Vivienda Pública · Visión integral</div>
       <h1 class="name">JOSEBA<br>OTEIZA</h1>
       <div class="tagline">Arquitectura habitable,<br>sostenible y social.</div>
@@ -324,7 +344,7 @@
     <!-- ---------- DARK COLUMN ---------- -->
     <aside class="col-dark">
       <svg class="topo" viewBox="0 0 272 900" preserveAspectRatio="none" aria-hidden="true">
-        <g fill="none" stroke="#8C6D46" stroke-width="1">
+        <g fill="none" stroke="#9A8463" stroke-width="1">
           <path d="M-20 120 C60 60 180 180 300 110"/>
           <path d="M-20 160 C60 100 180 220 300 150"/>
           <path d="M-20 200 C60 140 180 260 300 190"/>
@@ -379,20 +399,13 @@
           <span class="chip"><span class="ci"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3v7a2 2 0 0 0 4 0V3M8 3v18M17 3c-2 1-3 4-3 7h3zM17 10v11"/></svg></span>Gastronomía</span>
         </div>
       </div>
-      <svg class="dark-deco" viewBox="0 0 272 210" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
-        <g fill="none" stroke="#B08A58" stroke-width="1" stroke-linecap="round">
-          <line x1="12" y1="180" x2="260" y2="180"/>
-          <path d="M24 180v-70h34v70"/><path d="M31 110v-10"/>
-          <path d="M62 180v-96h40v96"/><path d="M70 96h24M70 112h24M70 128h24M70 144h24M70 160h24"/>
-          <path d="M106 180v-124h30v124"/><path d="M113 70h16M113 90h16M113 110h16M113 130h16M113 150h16"/>
-          <path d="M140 180v-150l22 -14v164"/><path d="M151 54v122"/>
-          <path d="M166 180v-88h40v88"/><path d="M174 106h24M174 124h24M174 142h24M174 160h24"/>
-          <path d="M206 180v-58h30v58"/><path d="M214 136h14M214 156h14"/>
-          <circle cx="40" cy="150" r="12"/><line x1="40" y1="162" x2="40" y2="180"/>
-          <circle cx="248" cy="150" r="13"/><line x1="248" y1="163" x2="248" y2="180"/>
-          <circle cx="90" cy="167" r="4"/><path d="M90 171v7M86 175h8"/>
-          <circle cx="128" cy="169" r="3.5"/><path d="M128 172v7"/>
-          <path d="M12 197 C70 187 150 207 260 193" opacity=".55"/>
+      <svg class="dark-deco" viewBox="0 0 272 220" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+        <g fill="none" stroke="#BCA98C" stroke-width="1.1" stroke-linecap="round">
+          <path d="M136 118 c26 -3 44 14 42 36 c-2 24 -24 38 -46 36 c-24 -2 -40 -20 -38 -40 c2 -19 20 -30 42 -32Z"/>
+          <path d="M136 98 c38 -4 64 20 62 54 c-2 36 -34 58 -66 54 c-34 -4 -58 -28 -55 -58 c3 -28 27 -46 59 -50Z"/>
+          <path d="M137 78 c50 -5 84 27 81 72 c-3 48 -45 76 -87 71 c-45 -5 -76 -37 -72 -77 c4 -38 36 -61 78 -66Z"/>
+          <path d="M138 58 c62 -6 104 34 100 90 c-2 28 -14 48 -32 62" opacity=".55"/>
+          <path d="M70 210 c-8 -14 -10 -32 -4 -46" opacity=".4"/>
         </g>
       </svg>
     </aside>
@@ -445,8 +458,9 @@
       </div>
 
       <div style="background:var(--paper-2);border:1px solid var(--line);border-left:3px solid var(--olive);border-radius:5px;padding:11px 13px;margin-bottom:22px;">
-        <div style="font-family:'Archivo';font-weight:800;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--olive-deep);margin-bottom:4px;">Práctica independiente · transversal</div>
+        <div style="font-family:'Montserrat';font-weight:800;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--olive-deep);margin-bottom:4px;">Práctica independiente · transversal</div>
         <p style="font-size:10px;line-height:1.45;color:var(--ink-soft);">Reformas integrales y cambio de uso de local a vivienda en Andoain (en curso). Diseño web y de software, cartelería, edición gráfica y audiovisual, e integración de IA en el flujo de trabajo.</p>
+        <div style="margin-top:7px;font-size:9.5px;letter-spacing:.05em;"><a href="https://joseba-bakartxo.com" target="_blank" rel="noopener" style="color:var(--olive-deep);font-weight:700;text-decoration:none;border-bottom:1px solid var(--olive);padding-bottom:1px;">joseba-bakartxo.com ↗</a><span style="color:var(--muted);margin:0 8px;">·</span><a href="https://joseba-bakartxo.com/baztango" target="_blank" rel="noopener" style="color:var(--olive-deep);font-weight:700;text-decoration:none;border-bottom:1px solid var(--olive);padding-bottom:1px;">/baztango ↗</a></div>
       </div>
 
       <!-- Otras experiencias -->
@@ -586,6 +600,10 @@
       </div>
 
       <a class="btn-portfolio" href="portfolio.html">Ver portfolio completo →</a>
+      <div class="btn-mini-row">
+        <a class="btn-mini" href="https://joseba-bakartxo.com" target="_blank" rel="noopener">JB ↗</a>
+        <a class="btn-mini" href="https://joseba-bakartxo.com/baztango" target="_blank" rel="noopener">Baztango ↗</a>
+      </div>
     </aside>
   </main>
 
@@ -618,14 +636,15 @@
 
   <!-- ================= CLOSING ================= -->
   <footer class="closing">
-    <svg class="skyline" width="100%" height="70" viewBox="0 0 1000 70" preserveAspectRatio="none" aria-hidden="true">
-      <g stroke="#B08A58" stroke-width="1.2" fill="none">
-        <path d="M0 68h1000"/>
-        <path d="M40 68V40h30v28M70 34h18v34M120 68V30h26v38M150 24h20v44M210 68V44h34v24M300 68V36h28v32M330 30h16v38M400 68V26h24v42M470 68V40h30v28M540 68V32h26v36M570 26h16v42M640 68V44h34v24M720 68V34h28v34M760 40h20v28M840 68V30h26v38M900 68V42h30v26"/>
-        <circle cx="255" cy="56" r="6"/><circle cx="700" cy="54" r="7"/>
+    <svg class="closing-rings" width="120" height="70" viewBox="0 0 120 70" aria-hidden="true" style="position:absolute;left:34px;top:50%;transform:translateY(-50%);opacity:.35;">
+      <g fill="none" stroke="#BCA98C" stroke-width="1">
+        <path d="M60 35 c14 -2 24 8 23 20 c-1 13 -13 21 -25 20 c-13 -1 -22 -11 -21 -22 c1 -11 11 -16 23 -18Z" transform="translate(0,-18)"/>
+        <path d="M60 24 c22 -2 37 12 36 31 c-1 20 -19 33 -38 31 c-20 -2 -33 -16 -31 -33 c2 -16 14 -27 33 -29Z" transform="translate(0,-18)"/>
+        <path d="M60 12 c30 -3 51 17 49 43 c-1 15 -8 27 -19 34" transform="translate(0,-18)" opacity=".6"/>
       </g>
     </svg>
     <div class="closing-inner">
+      <div class="foot-tag">Arquitectura con esencia, diseñada para perdurar.</div>
       <div class="foot-meta">
         <div class="meta-row">
           <div class="meta-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
@@ -742,6 +761,23 @@
   /* si se imprime, forzar todo visible */
   window.addEventListener('beforeprint', function(){
     all.forEach(function(el){ el.classList.add('vis'); });
+  });
+})();
+</script>
+
+
+<script>
+(function(){
+  requestAnimationFrame(function(){ document.body.classList.add('pg-in'); });
+  document.addEventListener('click', function(e){
+    var a = e.target.closest ? e.target.closest('a[href$="portfolio.html"], a[href$="index.html"]') : null;
+    if (!a || a.target === '_blank') return;
+    e.preventDefault();
+    document.body.classList.add('pg-out');
+    setTimeout(function(){ window.location.href = a.getAttribute('href'); }, 280);
+  });
+  window.addEventListener('pageshow', function(ev){
+    if (ev.persisted){ document.body.classList.remove('pg-out'); document.body.classList.add('pg-in'); }
   });
 })();
 </script>
